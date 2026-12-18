@@ -1,4 +1,4 @@
-# disclaimer don't share you bot token with anyone and don't abuse this code, it may get your account banned of off discord. 
+## disclaimer don't share you bot token with anyone and don't abuse this code, it may get your account banned of off discord. 
 
 You need to go to your Discord developer portal(https://discord.com/developers/home), then from then make a new application and copy the bots token.
 When you copied the Bots token put it in between those 2 brackets 
